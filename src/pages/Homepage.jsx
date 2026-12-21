@@ -3,7 +3,9 @@ import React from 'react'
 // import '../starting code/styles/pages/index.css'
 // import "../starting code/styles/shared/header.css"
 
-import "../src/index.css"
+
+import "./header.css"
+import "./Homepage.css"
 
 export default function Homepage(){
     return(
