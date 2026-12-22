@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-router'
+import Header from '../Components/Header'
 
 import "./header.css"
 import "./Homepage.css"
@@ -7,39 +7,9 @@ import "./Homepage.css"
 export default function Homepage(){
     return(
         <>
-       
-        <div className="header">
-      <div className="left-section">
-        <Link to="/" className="header-link">
-          <img className="logo"
-            src="images/logo-white.png" />
-          <img className="mobile-logo"
-            src="images/mobile-logo-white.png" />
-        </Link>
-      </div>
+        <Header />
 
-      <div className="middle-section">
-        <input className="search-bar" type="text" placeholder="Search" />
-
-        <button className="search-button">
-          <img className="search-icon" src="images/icons/search-icon.png" />
-        </button>
-      </div>
-
-      <div className="right-section">
-        <Link className="orders-link header-link" to="/Orders">
-          <span className="orders-text">Orders</span>
-        </Link>
-
-        <Link className="cart-link header-link" to="/checkout">
-          <img className="cart-icon" src="images/icons/cart-icon.png" />
-          <div className="cart-quantity">6</div>
-          <div className="cart-text">Cart</div>
-        </Link>
-      </div>
-    </div>
-
-    <div className="home-page">
+      <div className="home-page">
       <div className="products-grid">
         <div className="product-container">
           <div className="product-image-container">
