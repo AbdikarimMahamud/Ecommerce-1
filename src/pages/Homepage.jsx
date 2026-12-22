@@ -5,7 +5,12 @@ import "./header.css"
 import "./Homepage.css"
 
 export default function Homepage(){
+
+  React.useEffect(() => {
+        document.querySelector("link[rel='icon']").href = "/images/home-favicon.png"
+    }, [])
     return(
+
         <>
         <Header />
 

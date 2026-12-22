@@ -4,6 +4,10 @@ import './checkout.css'
 import './checkout-header.css'
 
 export default function CheckoutPage(){
+
+     React.useEffect(()=>{
+            document.querySelector("link[rel=icon]").href="/images/checkout-favicon.png"
+        })
     return(
 <>
  <title>Checkout</title>

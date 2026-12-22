@@ -3,6 +3,10 @@ import { Link } from 'react-router'
 import "./tracking.css"
 
 export default function TrackingPage(){
+
+     React.useEffect(()=>{
+            document.querySelector("link[rel=icon]").href="/images/tracking-favicon.png"
+        })
     return(
         <>
       <div className="header">

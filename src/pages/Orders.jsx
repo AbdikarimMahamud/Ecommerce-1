@@ -3,7 +3,12 @@ import {Link} from 'react-router'
 import "./orders.css"
 
 export default function Orders(){
+
+    React.useEffect(()=>{
+        document.querySelector("link[rel=icon]").href="/images/orders-favicon.png"
+    })
     return(
+        
         <>
         <title>Orders</title>
          <div class="header">
