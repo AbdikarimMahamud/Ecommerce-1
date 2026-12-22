@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import {useEffect} from 'react'
+import {Routes,Route} from 'react-router'
 
 import './App.css'
 import "../src/index.css"
@@ -10,7 +11,12 @@ function App() {
 
   return (
     <>
-    <Homepage/>
+    <Routes>
+      <Route path='/' element={<Homepage/>}/>
+    </Routes>
+     
+    
+   
     </>
   )
 
