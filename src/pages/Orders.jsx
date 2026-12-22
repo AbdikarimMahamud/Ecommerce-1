@@ -83,7 +83,7 @@ export default function Orders(){
             </div>
 
             <div class="product-actions">
-              <Link to="tracking.html">
+              <Link to="/Tracking">
                 <button class="track-package-button button-secondary">
                   Track package
                 </button>
@@ -111,7 +111,7 @@ export default function Orders(){
             </div>
 
             <div class="product-actions">
-              <Link to="tracking.html">
+              <Link to="/Tracking">
                 <button class="track-package-button button-secondary">
                   Track package
                 </button>
@@ -162,7 +162,7 @@ export default function Orders(){
             </div>
 
             <div class="product-actions">
-              <Link to="tracking.html">
+              <Link to="/Tracking">
                 <button class="track-package-button button-secondary">
                   Track package
                 </button>
