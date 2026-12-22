@@ -1,4 +1,6 @@
 import React from "react"
+import './checkout.css'
+import './checkout-header.css'
 
 export default function CheckoutPage(){
     return(
@@ -63,7 +65,7 @@ export default function CheckoutPage(){
                   Choose a delivery option:
                 </div>
                 <div className="delivery-option">
-                  <input type="radio" checked
+                  <input type="radio" 
                     className="delivery-option-input"
                     name="delivery-option-1" />
                   <div>

@@ -6,6 +6,7 @@ import './App.css'
 import "../src/index.css"
 import Homepage from './pages/Homepage'
 import CheckoutPage from './pages/CheckoutPage'
+import Orders from './pages/Orders'
 
 function App() {
  
@@ -16,6 +17,8 @@ function App() {
     <Routes>
       <Route path='/' element={<Homepage/>}/>
       <Route path='Checkout' element={<CheckoutPage/>}/>
+      <Route path='Orders' element={<Orders/>}/>
+      
    
     </Routes>
      
