@@ -7,6 +7,7 @@ import "./Homepage.css"
 export default function Homepage(){
     return(
         <>
+       
         <div className="header">
       <div className="left-section">
         <Link to="/" className="header-link">

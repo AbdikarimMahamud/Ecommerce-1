@@ -12,6 +12,7 @@ function App() {
 
   return (
     <>
+    <title>Home</title>
     <Routes>
       <Route path='/' element={<Homepage/>}/>
       <Route path='Checkout' element={<CheckoutPage/>}/>
