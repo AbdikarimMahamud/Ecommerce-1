@@ -1,4 +1,5 @@
 import React from "react"
+import { Link } from "react-router"
 import './checkout.css'
 import './checkout-header.css'
 
@@ -9,15 +10,15 @@ export default function CheckoutPage(){
 <div className="checkout-header">
       <div className="header-content">
         <div className="checkout-header-left-section">
-          <a href="index.html">
+          <Link to="/">
             <img className="logo" src="images/logo.png" />
             <img className="mobile-logo" src="images/mobile-logo.png" />
-          </a>
+          </Link>
         </div>
 
         <div className="checkout-header-middle-section">
-          Checkout (<a className="return-to-home-link"
-            href="index.html">8 items</a>)
+          Checkout (<Link className="return-to-home-link"
+            to="/">8 items</Link>)
         </div>
 
         <div className="checkout-header-right-section">
@@ -65,7 +66,7 @@ export default function CheckoutPage(){
                   Choose a delivery option:
                 </div>
                 <div className="delivery-option">
-                  <input type="radio" 
+                  <input type="radio"
                     className="delivery-option-input"
                     name="delivery-option-1" />
                   <div>
@@ -154,7 +155,7 @@ export default function CheckoutPage(){
                   </div>
                 </div>
                 <div className="delivery-option">
-                  <input type="radio" checked className="delivery-option-input"
+                  <input type="radio" defaultChecked className="delivery-option-input"
                     name="delivery-option-2" />
                   <div>
                     <div className="delivery-option-date">
