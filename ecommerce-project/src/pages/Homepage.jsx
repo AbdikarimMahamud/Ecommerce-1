@@ -7,13 +7,14 @@ import {products} from "../../starting code/data/products"
 
 export default function Homepage(){
 const [products,setProducts]=React.useState([])
+const [cart,setCart]=React.useState([])
   React.useEffect(()=>{
 fetch("http://localhost:3000/api/products")
 .then((response)=>{
     return response.json()
    
   }).then((data)=>{
-   setProducts(data)
+ setProducts(data)
   
  
   
@@ -24,7 +25,8 @@ fetch("http://localhost:3000/api/cart-items")
    return response.json()
   })
   .then(data=>{
-    console.log(data)
+   setCart(data)
+   console.log(data)
   })
   },[])
 
