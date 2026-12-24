@@ -2,6 +2,16 @@ import { Link, NavLink } from 'react-router'
 import "../pages/header.css"
 
 export default function Header({cart}){
+
+  let totalQuantity=0
+
+  cart.map((cartItem)=>(
+    totalQuantity+=cartItem.quantity
+   
+  )
+
+)
+ console.log(`the total quantity of the cart is ${totalQuantity}`)
     return(
       <div className="header">
         <div className="left-section">
@@ -26,7 +36,7 @@ export default function Header({cart}){
 
           <NavLink className="cart-link header-link" to="/checkout">
             <img className="cart-icon" src="images/icons/cart-icon.png" />
-            <div className="cart-quantity">6</div>
+            <div className="cart-quantity">{totalQuantity}</div>
             <div className="cart-text">Cart</div>
           </NavLink>
         </div>
