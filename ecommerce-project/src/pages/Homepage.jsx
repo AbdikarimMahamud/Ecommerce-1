@@ -14,12 +14,18 @@ fetch("http://localhost:3000/api/products")
    
   }).then((data)=>{
    setProducts(data)
-   console.log(data)
-
+  
  
   
 })
 
+fetch("http://localhost:3000/api/cart-items")
+.then(response=>{
+   return response.json()
+  })
+  .then(data=>{
+    console.log(data)
+  })
   },[])
 
 
