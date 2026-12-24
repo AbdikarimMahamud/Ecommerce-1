@@ -12,10 +12,24 @@ fetch("http://localhost:3000/api/products")
     return response.json()
    
   }).then((data)=>{
-  data.forEach(piece=>(
-    console.log(piece.name)
-  ))
+ console.log("")
+ 
+  
 })
+
+async function getData(){
+const response=await fetch("http://localhost:3000/api/products")
+const data= await response.json()
+data.forEach(piece=>(
+  console.log(piece.name)))
+
+return data
+
+}
+
+getData()
+
+
   
 
 
