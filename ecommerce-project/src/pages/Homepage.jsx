@@ -40,7 +40,7 @@ fetch("http://localhost:3000/api/cart-items")
     return(
 
         <>
-        <Header />
+        <Header cart={cart} />
 
       <div className="home-page">
 

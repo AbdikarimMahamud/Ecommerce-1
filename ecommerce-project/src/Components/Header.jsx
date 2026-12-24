@@ -1,7 +1,7 @@
 import { Link, NavLink } from 'react-router'
 import "../pages/header.css"
 
-export default function Header(){
+export default function Header({cart}){
     return(
       <div className="header">
         <div className="left-section">
