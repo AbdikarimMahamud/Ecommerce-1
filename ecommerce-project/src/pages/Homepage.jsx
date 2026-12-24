@@ -17,18 +17,6 @@ fetch("http://localhost:3000/api/products")
   
 })
 
-async function getData(){
-const response=await fetch("http://localhost:3000/api/products")
-const data= await response.json()
-data.forEach(piece=>(
-  console.log(piece.name)))
-
-return data
-
-}
-
-getData()
-
 
   
 
