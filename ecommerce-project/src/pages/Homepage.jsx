@@ -7,6 +7,18 @@ import {products} from "../../starting code/data/products"
 
 export default function Homepage(){
 
+fetch("http://localhost:3000/api/products")
+.then((response)=>{
+    return response.json()
+   
+  }).then((data)=>{
+  data.forEach(piece=>(
+    console.log(piece.name)
+  ))
+})
+  
+
+
   React.useEffect(() => {
         document.querySelector("link[rel='icon']").href = "/images/home-favicon.png"
     }, [])
